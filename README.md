@@ -43,5 +43,5 @@ Você pode visualizar o layout do projeto através [DESSE LINK](https://www.figm
 Esse projeto está sob a licença MIT.
 
 
-Feito com amor by Rocketseat :wave: [Participe da nossa comunidade!]
+Feito com ❤️ pela Rocketseat :wave: [Participe da nossa comunidade!]
 (https://discord.gg/rocktseat)
