@@ -1,18 +1,47 @@
-# DevLinks
+<h1 align="DevLinks">DevLinks</h1>
 
-Projeto de links pessoais desenvolvido durante os estudos da Rocketseat.
+<p align="center">
+Programa exclusivo e gratuito, promovido pela Rocketseat para ensino de tecnologias WEB.
+</p>
 
-## Tecnologias
+<p align="center">
+  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#-projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#-layout">Layout</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#memo-licença">Licença</a>
+</p>
 
-- HTML
-- CSS
+<p align="center">
+  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=MIT&color=49AA26&labelColor=000000">
+</p>
+
+<br>
+
+<p align="center">
+  <img alt="projeto DevLinks" src=".github/preview.jpg" width="100%">
+  </p>
+
+## 🚀 Tecnologias
+
+Esse projeto foi desenvolvido com as seguintes tecnologias:
+
+- HTML e CSS
 - JavaScript
+- Git e Github
+- Figma
 
-## Funcionalidades
+## 💻 Projeto
 
-- Exibicao de links sociais
-- Alternancia entre tema claro e tema escuro
+O DevLinks é um agregador de links para usar como cartão de visitas online.
 
-## Como visualizar
+## 🔖 Layout
 
-Abra o arquivo `index.html` no navegador ou utilize a extensao Live Server no VS Code.
+Você pode visualizar o layout do projeto através [DESSE LINK](https://www.figma.com/file/MF894TdzM99Fa9Ssu4KvMa/DevLinks-(Copy)?node-id=1%3A113&t=8x94o7ecTaQMC2CS-1/duplicate). É necessário ter conta no [Figma](https://figma.com) para acessá-lo.
+
+## :memo: Licença
+
+Esse projeto está sob a licença MIT.
+
+
+Feito com amor by Rocketseat :wave: [Participe da nossa comunidade!]
+(https://discord.gg/rocktseat)
