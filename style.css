@@ -20,13 +20,9 @@
   --switch-bg-url:url(./assets/Sun.svg);
 }
 body {
- /*background-image: url(./assets/bg-mobile.jpg);
- background-repeat: no-repeat;
- background-position: top center;
- background-size: cover;
- */
- /*background: color image repeat posicion/   size*/
   background: var(--text-url) no-repeat top center/cover;
+  min-height: 100vh;
+  min-height: 100dvh;
 }
 body * {
   font-family: "Inter", sans-serif;
@@ -127,11 +123,11 @@ background: rgba(255, 255, 255, 0.05);
 }
 
 #social-links {
-  width: 360px;
+  width: min(100%, 360px);
   max-width: 360px;
   margin: 0 auto;
   position: relative;
-  left: 24px;
+  left: 0;
   display: flex;
   justify-content: center;
   padding: 24px 0;
@@ -155,6 +151,14 @@ background: rgba(255, 255, 255, 0.05);
 footer {
   text-align: center;
   padding: 24px;
-  position: relative;
-  left: 24px;
+}
+
+/* media queries*/
+@media (min-width: 700px) {
+  :root {
+    --text-url: url(./assets/bg-desktop.jpg);
+  }
+  .light {
+    --text-url: url(./assets/bg-desktop-light.jpg);
+  }
 }
